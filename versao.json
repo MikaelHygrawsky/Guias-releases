@@ -1,9 +1,8 @@
 {
-  "versao": "1.13.3",
-  "url": "https://github.com/MikaelHygrawsky/Guias-releases/releases/download/v1.13.3/Guias-de-Deposito-Setup-1.13.3.exe",
+  "versao": "1.13.4",
+  "url": "https://github.com/MikaelHygrawsky/Guias-releases/releases/download/v1.13.4/Guias-de-Deposito-Setup-1.13.4.exe",
   "notas": [
-    "Se a abertura do programa falhar, a tela mostra o motivo e um botão para tentar de novo, em vez de ficar só verde.",
-    "Os erros do programa ficam gravados no arquivo erros.log (pasta do programa em AppData), para facilitar achar a causa de problemas."
+    "Almoxarifado: o cabeçalho das páginas do relatório novo não aparece mais como linha não reconhecida."
   ],
-  "sha512": "eb3b8c6426bd06a568ea32cd69202c1396d7efa38d16faa79a6d34e1d330f7ca60de1f9d1e4ca44acd885d70bf1988ac9bc58ad396518583d33b18c85ea479ac"
+  "sha512": "759ad9bd064cd9d2807c94a147f6a826ba64a2c34f7149073ccfdb55ec8db98925fa1fa40814246f422624e912d37fd1e3286c65062ed491bd8eb66ac7f8da31"
 }
