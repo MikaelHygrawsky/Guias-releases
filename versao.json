@@ -1,8 +1,10 @@
 {
-  "versao": "1.13.4",
-  "url": "https://github.com/MikaelHygrawsky/Guias-releases/releases/download/v1.13.4/Guias-de-Deposito-Setup-1.13.4.exe",
+  "versao": "1.14.0",
+  "url": "https://github.com/MikaelHygrawsky/Guias-releases/releases/download/v1.14.0/Guias-de-Deposito-Setup-1.14.0.exe",
   "notas": [
-    "Almoxarifado: o cabeçalho das páginas do relatório novo não aparece mais como linha não reconhecida."
+    "Novo assistente Gemini: botão com a estrela ao lado do chat que preenche guias e recibos, mostra cotações e a Bolsa, abre telas, consulta o cadastro e imprime, sempre com as permissões de cada pessoa.",
+    "O Gemini também conversa e tira dúvidas; só a frase digitada vai ao Google.",
+    "Files Hub: botão Completar com Gemini para as contas em que faltam dados."
   ],
-  "sha512": "759ad9bd064cd9d2807c94a147f6a826ba64a2c34f7149073ccfdb55ec8db98925fa1fa40814246f422624e912d37fd1e3286c65062ed491bd8eb66ac7f8da31"
+  "sha512": "6f06d184df023d0fcdbf2b3df093f99222c8acc025461f6dbcccd1f5dc8336c96f88596b431e6b25ae59e7c8cc94cd938d7ac8e8332c525f42bcf67d90a83379"
 }
